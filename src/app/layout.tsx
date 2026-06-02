@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { PerformanceProvider } from '@/context/PerformanceContext';
 
 export const metadata: Metadata = {
   title: "陈嘉斌 | 数据分析师 · AI产品运营",
@@ -20,7 +21,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="zh-CN" className="scroll-smooth">
-      <body className="min-h-screen">{children}</body>
+      <body className="min-h-screen">
+        <PerformanceProvider>{children}</PerformanceProvider>
+      </body>
     </html>
   );
 }

@@ -211,8 +211,9 @@
   animation: twinkle 2s ease-in-out infinite;
 }
 
-/* ===== 无障碍 ===== */
+/* ===== 无障碍 + 性能降级 ===== */
 
+/* 系统 reduce 偏好：关闭所有动画 */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -220,6 +221,24 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* 低性能设备：简化动效 */
+@media (prefers-reduced-motion: reduce), (max-width: 767px) {
+  .perf-low .glow-cyan,
+  .perf-low .glow-cyan-strong,
+  .perf-low .glow-purple,
+  .perf-low .glow-gold {
+    box-shadow: none;
+  }
+
+  .perf-low .mouse-glow {
+    display: none;
+  }
+
+  .perf-low .neon-border::before {
+    display: none;
   }
 }
 
