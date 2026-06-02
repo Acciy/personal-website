@@ -9,7 +9,7 @@ interface Card3DProps {
   glareColor?: string;
 }
 
-export default function Card3D({ children, className, glareColor = 'rgba(212, 168, 83, 0.12)' }: Card3DProps) {
+export default function Card3D({ children, className, glareColor = 'rgba(0, 212, 255, 0.1)' }: Card3DProps) {
   const [rotateX, setRotateX] = useState(0);
   const [rotateY, setRotateY] = useState(0);
   const [glarePosition, setGlarePosition] = useState({ x: 50, y: 50 });
@@ -18,19 +18,14 @@ export default function Card3D({ children, className, glareColor = 'rgba(212, 16
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (!cardRef.current) return;
-
     const rect = cardRef.current.getBoundingClientRect();
     const centerX = rect.left + rect.width / 2;
     const centerY = rect.top + rect.height / 2;
     const mouseX = e.clientX - centerX;
     const mouseY = e.clientY - centerY;
-
     setRotateX((mouseY / (rect.height / 2)) * -8);
     setRotateY((mouseX / (rect.width / 2)) * 8);
-
-    const glareX = ((e.clientX - rect.left) / rect.width) * 100;
-    const glareY = ((e.clientY - rect.top) / rect.height) * 100;
-    setGlarePosition({ x: glareX, y: glareY });
+    setGlarePosition({ x: ((e.clientX - rect.left) / rect.width) * 100, y: ((e.clientY - rect.top) / rect.height) * 100 });
   };
 
   const handleMouseLeave = () => {
@@ -51,7 +46,6 @@ export default function Card3D({ children, className, glareColor = 'rgba(212, 16
       className={cn('relative perspective-1000', className)}
       style={{ transformStyle: 'preserve-3d' }}
     >
-      {/* Glare effect */}
       <div
         className="absolute inset-0 rounded-2xl pointer-events-none z-10 transition-opacity duration-300"
         style={{

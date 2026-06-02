@@ -53,7 +53,7 @@ export default function Typewriter({
       <motion.span
         animate={{ opacity: [1, 0] }}
         transition={{ repeat: Infinity, duration: 0.7, ease: 'easeInOut' }}
-        className="inline-block w-[3px] h-[0.85em] bg-primary ml-0.5 align-middle"
+        className="inline-block w-[3px] h-[0.85em] bg-accent ml-0.5 align-middle rounded-sm shadow-[0_0_8px_rgba(0,212,255,0.6)]"
       />
     </span>
   );

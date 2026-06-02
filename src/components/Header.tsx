@@ -47,7 +47,7 @@ export default function Header() {
         className={cn(
           'fixed top-0 left-0 right-0 z-50 transition-all duration-500',
           scrolled
-            ? 'bg-[#0a0a0a]/80 backdrop-blur-xl border-b border-white/[0.06] shadow-[0_4px_30px_rgba(0,0,0,0.3)]'
+            ? 'bg-background/80 backdrop-blur-xl border-b border-white/[0.06] shadow-[0_4px_30px_rgba(0,0,0,0.3)]'
             : 'bg-transparent'
         )}
       >
@@ -70,15 +70,15 @@ export default function Header() {
                   className={cn(
                     'relative px-4 py-2 text-sm tracking-wider transition-all duration-300 rounded-lg',
                     active === s.id
-                      ? 'text-primary font-medium'
-                      : 'text-[#6b6560] hover:text-[#a09888] hover:bg-white/[0.03]'
+                      ? 'text-accent font-medium'
+                      : 'text-text-muted hover:text-text-secondary hover:bg-white/[0.03]'
                   )}
                 >
                   {s.label}
                   {active === s.id && (
                     <motion.div
                       layoutId="nav-indicator"
-                      className="absolute bottom-0 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-primary rounded-full"
+                      className="absolute bottom-0 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-accent rounded-full shadow-[0_0_6px_rgba(0,212,255,0.5)]"
                       transition={{ type: 'spring', stiffness: 400, damping: 30 }}
                     />
                   )}
@@ -94,18 +94,9 @@ export default function Header() {
             className="md:hidden flex flex-col gap-1.5 p-2"
             aria-label="菜单"
           >
-            <motion.span
-              animate={mobileOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }}
-              className="block w-6 h-0.5 bg-text-primary origin-center"
-            />
-            <motion.span
-              animate={mobileOpen ? { opacity: 0, scaleX: 0 } : { opacity: 1, scaleX: 1 }}
-              className="block w-6 h-0.5 bg-text-primary"
-            />
-            <motion.span
-              animate={mobileOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }}
-              className="block w-6 h-0.5 bg-text-primary origin-center"
-            />
+            <motion.span animate={mobileOpen ? { rotate: 45, y: 7 } : { rotate: 0, y: 0 }} className="block w-6 h-0.5 bg-text-primary origin-center" />
+            <motion.span animate={mobileOpen ? { opacity: 0, scaleX: 0 } : { opacity: 1, scaleX: 1 }} className="block w-6 h-0.5 bg-text-primary" />
+            <motion.span animate={mobileOpen ? { rotate: -45, y: -7 } : { rotate: 0, y: 0 }} className="block w-6 h-0.5 bg-text-primary origin-center" />
           </motion.button>
         </nav>
       </motion.header>
@@ -117,7 +108,7 @@ export default function Header() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-40 bg-[#0a0a0a]/95 backdrop-blur-2xl flex flex-col items-center justify-center md:hidden"
+            className="fixed inset-0 z-40 bg-background/95 backdrop-blur-2xl flex flex-col items-center justify-center md:hidden"
           >
             <div className="flex flex-col items-center gap-2">
               {sections.map((s, i) => (
@@ -131,8 +122,8 @@ export default function Header() {
                   className={cn(
                     'text-3xl tracking-wider py-3 px-8 rounded-xl transition-all duration-300',
                     active === s.id
-                      ? 'text-primary font-medium bg-primary/10'
-                      : 'text-[#a09888] hover:text-primary'
+                      ? 'text-accent font-medium bg-accent/10'
+                      : 'text-text-secondary hover:text-accent'
                   )}
                 >
                   {s.label}

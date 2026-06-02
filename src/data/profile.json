@@ -18,5 +18,64 @@
         "email": "mailto:bb2540739483@outlook.com",
         "linkedin": "",
         "github": ""
+    },
+    "interests": {
+        "Fitness": ["Running", "Gym", "Swimming"],
+        "Reading": ["Sci-Fi", "Psychology", "Technology"],
+        "Music": ["Pop", "R&B", "Lo-fi"]
+    },
+    "hero": {
+        "badge": "欢迎访问我的个人主页",
+        "typewriterTexts": ["数据分析师", "AI产品运营", "数据驱动决策者"],
+        "scrollHint": "向下滚动",
+        "ctaPrimary": "查看项目",
+        "ctaSecondary": "联系我"
+    },
+    "about": {
+        "label": "关于我",
+        "headline1": "将想法转化为",
+        "headline2": "数据价值",
+        "schoolBadge": "211",
+        "stats": [
+            { "value": "3+", "label": "Internship Experience" },
+            { "value": "5000+", "label": "Product SKUs Managed" },
+            { "value": "92%", "label": "Model Recall Rate" },
+            { "value": "40%", "label": "Satisfaction Boost" }
+        ]
+    },
+    "experience": {
+        "label": "经历",
+        "title": "教育 & 实习",
+        "subtitle": "学术背景与职业经历的双重积累",
+        "eduTitle": "教育背景",
+        "eduTitleEn": "ACADEMIC BACKGROUND",
+        "workTitle": "实习经历",
+        "workTitleEn": "INTERNSHIP EXPERIENCE",
+        "gpaLabel": "GPA",
+        "coursesLabel": "核心课程",
+        "campusLabel": "校园经历"
+    },
+    "projects": {
+        "label": "项目",
+        "title": "精选项目",
+        "subtitle": "每一个项目都是一次创新的尝试"
+    },
+    "skills": {
+        "label": "技能",
+        "title": "专业技能",
+        "subtitle": "多维度技能矩阵，全方位支撑项目落地"
+    },
+    "contact": {
+        "label": "联系",
+        "headline1": "期待与您",
+        "headline2": "合作",
+        "description": "如果您有合适的工作机会或合作意向，欢迎随时联系我！",
+        "cta": "发送邮件",
+        "emailLabel": "邮箱",
+        "phoneLabel": "电话",
+        "hometownLabel": "籍贯"
+    },
+    "footer": {
+        "tagline": "用心设计与构建"
     }
 }
