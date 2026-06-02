@@ -247,10 +247,12 @@ export default function ParticleBackground() {
           ctx.fill();
         }
 
-        // Connections between nearby stars (high/mid tier only)
-        if (tier !== 'low') {
-          for (const other of stars) {
-            if (other === s) continue;
+        // Connections between nearby stars (high/mid tier, every 3 frames)
+        const shouldDrawConnections = t % 3 === 0;
+        if (tier !== 'low' && shouldDrawConnections) {
+          const startIdx = stars.indexOf(s);
+          for (let j = startIdx + 1; j < stars.length; j++) {
+            const other = stars[j];
             const ddx = s.x - other.x;
             const ddy = s.y - other.y;
             const d = Math.sqrt(ddx * ddx + ddy * ddy);

@@ -8,9 +8,8 @@ interface StreamDrop {
   chars: string[];
   length: number;
   opacity: number;
-  hue: number; // 190=cayan, 270=purple
+  hue: number;
   fontSize: number;
-  headIndex: number; // current char position in the drop
 }
 
 const CHARS = '01アイウエオカキクケコサシスセソタチツテトナニヌネノABCDEF0123456789$%#@&*';
@@ -53,7 +52,6 @@ export default function DataStreamBackground() {
         opacity: Math.random() * 0.12 + 0.06,
         hue: Math.random() > 0.5 ? 190 : 275,
         fontSize: Math.random() * 5 + 11,
-        headIndex: 0,
       });
     }
     return drops;

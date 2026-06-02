@@ -44,6 +44,7 @@ export default function MagneticButton({ href, children, className = '', isPrima
     <motion.a
       ref={btnRef}
       href={href}
+      rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       animate={magneticEnabled ? { x: pos.x, y: pos.y } : {}}

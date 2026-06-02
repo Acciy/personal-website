@@ -123,6 +123,7 @@ function WeChatQRModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => vo
             {/* Close button */}
             <button
               onClick={onClose}
+              autoFocus
               className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full
                          text-text-muted hover:text-accent hover:bg-accent/10 transition-all duration-200"
               aria-label="关闭"
@@ -191,6 +192,7 @@ export default function SocialIcons({ links }: SocialIconsProps) {
                 whileHover={{ scale: 1.15, y: -2 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => setShowWechatQR(true)}
+                aria-label={`通过${link.name}联系`}
                 className="group relative flex items-center justify-center w-11 h-11 rounded-full
                            border border-white/10 bg-white/[0.03] backdrop-blur-sm
                            text-text-secondary hover:text-accent hover:border-accent/40
@@ -214,11 +216,11 @@ export default function SocialIcons({ links }: SocialIconsProps) {
               variants={itemVariants}
               whileHover={{ scale: 1.15, y: -2 }}
               whileTap={{ scale: 0.9 }}
+              aria-label={`通过${link.name}联系`}
               className="group relative flex items-center justify-center w-11 h-11 rounded-full
                          border border-white/10 bg-white/[0.03] backdrop-blur-sm
                          text-text-secondary hover:text-accent hover:border-accent/40
                          transition-all duration-300"
-              title={link.name}
             >
               <div className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-accent/10 blur-md" />
               <span className="relative z-10">

@@ -24,9 +24,9 @@ export default function ParallaxLayer({
   });
 
   const y = useTransform(scrollYProgress, [0, 1], ['0%', `${speed * 30}%`]);
-  const opacity = speed < 0
-    ? useTransform(scrollYProgress, [0, 0.3, 0.8], [0, 1, 0])
-    : useTransform(scrollYProgress, [0, 0.8], [1, 0]);
+  const opacityForward = useTransform(scrollYProgress, [0, 0.8], [1, 0]);
+  const opacityReverse = useTransform(scrollYProgress, [0, 0.3, 0.8], [0, 1, 0]);
+  const opacity = speed < 0 ? opacityReverse : opacityForward;
 
   return (
     <motion.div ref={ref} style={{ y, opacity, ...style }} className={className}>

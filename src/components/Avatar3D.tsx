@@ -1,5 +1,5 @@
 'use client';
-import { useRef, useEffect, useState, useCallback } from 'react';
+import { useRef, useState, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { usePerformance } from '@/context/PerformanceContext';

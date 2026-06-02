@@ -22,6 +22,7 @@ export default function TextShine({ children, className = '' }: TextShineProps) 
           backgroundSize: '200% 100%',
           animation: 'textShine 6s ease-in-out infinite',
           mixBlendMode: 'overlay',
+          backgroundClip: 'text',
           WebkitBackgroundClip: 'text',
           WebkitTextFillColor: 'transparent',
         }}

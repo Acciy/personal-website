@@ -28,6 +28,7 @@ export default function HeroSection() {
   const layer0Y = useTransform(scrollYProgress, [0, 1], ['0%', '25%']);
   const layer0Opacity = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
   const layerPlus1Y = useTransform(scrollYProgress, [0, 1], ['0%', '30%']);
+  const layerPlus1Opacity = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
   const avatarScale = useTransform(scrollYProgress, [0, 0.5], [1, 0.85]);
 
   return (
@@ -135,7 +136,7 @@ export default function HeroSection() {
 
       {/* ── Layer +1：按钮 + 社交图标（略快 1.1x）── */}
       <motion.div
-        style={{ y: layerPlus1Y, opacity: layer0Opacity }}
+        style={{ y: layerPlus1Y, opacity: layerPlus1Opacity }}
         className="relative z-20 w-full max-w-6xl mx-auto px-6"
       >
         <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-20">
