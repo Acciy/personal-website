@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "title": "社区老年人健康数据监测与风险预警系统",
+        "description": "本科毕业设计。采用Django+MySQL三层架构，创新设计规则引擎AI双轨预警机制，集成Celery+Redis异步任务调度，通过随机森林算法实现跌倒风险分级评估（正类召回率92.1%），ARIMA模型实现血压短时序预测。",
+        "tags": [
+            "Python",
+            "Django",
+            "MySQL",
+            "Celery",
+            "Redis",
+            "随机森林",
+            "ARIMA"
+        ],
+        "image": "/images/project-1.png",
+        "link": ""
+    },
+    {
+        "id": 2,
+        "title": "用户消费行为分析项目",
+        "description": "西南大学大数据竞赛项目。处理用户行为数据，完成数据清洗与特征工程，构建RFM用户分层模型，模型准确率85%，输出数据分析报告与运营优化策略。",
+        "tags": [
+            "Python",
+            "数据分析",
+            "RFM模型",
+            "特征工程"
+        ],
+        "image": "/images/project-2.png",
+        "link": ""
+    },
+    {
+        "id": 3,
+        "title": "个人理财APP信息系统设计与开发",
+        "description": "主导APP系统数据库全流程设计，绘制E-R图，完成数据模型与核心表结构搭建。撰写系统分析报告，优化数据存储与流转效率，保障系统运行稳定性。",
+        "tags": [
+            "数据库设计",
+            "E-R图",
+            "系统分析",
+            "MySQL"
+        ],
+        "image": "/images/project-3.png",
+        "link": ""
+    }
+]

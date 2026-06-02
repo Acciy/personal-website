@@ -1,0 +1,991 @@
+
+> personal_website@1.0.0 dev
+> next dev
+
+⚠ Port 3000 is in use by process 8996, using available port 3001 instead.
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://172.30.235.175:3001
+✓ Ready in 947ms
+
+○ Compiling / ...
+⨯ ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"role"[0m: [32m"ERP 实施顾问（电商）"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   [32m"name"[0m: [32m"陈嘉斌"[0m,
+  [90m3 |[0m   [32m"title"[0m: [32m"数据分析师 | AI产品运营"[0m,
+  [90m4 |[0m   [32m"tagline"[0m: [32m"用数据驱动决策，以AI赋能产品"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"title"[0m: [32m"社区老年人健康数据监测与风险预警系统"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"category"[0m: [32m"数据处理"[0m,
+  [90m4 |[0m     [32m"items"[0m: [[32m"Python"[0m, [32m"SQL"[0m, [32m"Excel"[0m, [32m"Tableau"[0m, [32m"FineBI"[0m, [32m"数据清洗"[0m]
+
+expected value at line 1 column 1
+
+
+ GET / 500 in 5.2s (next.js: 5.0s, application-code: 222ms)
+[browser] Uncaught Error: ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./src/data/experience.json:1:1)
+    at <unknown> (Error: (./src/data/experience.json:1:1)
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+⨯ ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"role"[0m: [32m"ERP 实施顾问（电商）"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   [32m"name"[0m: [32m"陈嘉斌"[0m,
+  [90m3 |[0m   [32m"title"[0m: [32m"数据分析师 | AI产品运营"[0m,
+  [90m4 |[0m   [32m"tagline"[0m: [32m"用数据驱动决策，以AI赋能产品"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"title"[0m: [32m"社区老年人健康数据监测与风险预警系统"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"category"[0m: [32m"数据处理"[0m,
+  [90m4 |[0m     [32m"items"[0m: [[32m"Python"[0m, [32m"SQL"[0m, [32m"Excel"[0m, [32m"Tableau"[0m, [32m"FineBI"[0m, [32m"数据清洗"[0m]
+
+expected value at line 1 column 1
+
+
+ GET / 500 in 17ms (next.js: 8ms, application-code: 9ms)
+[browser] Uncaught Error: ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./src/data/experience.json:1:1)
+    at <unknown> (Error: (./src/data/experience.json:1:1)
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+⨯ ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"role"[0m: [32m"ERP 实施顾问（电商）"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   [32m"name"[0m: [32m"陈嘉斌"[0m,
+  [90m3 |[0m   [32m"title"[0m: [32m"数据分析师 | AI产品运营"[0m,
+  [90m4 |[0m   [32m"tagline"[0m: [32m"用数据驱动决策，以AI赋能产品"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"title"[0m: [32m"社区老年人健康数据监测与风险预警系统"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"category"[0m: [32m"数据处理"[0m,
+  [90m4 |[0m     [32m"items"[0m: [[32m"Python"[0m, [32m"SQL"[0m, [32m"Excel"[0m, [32m"Tableau"[0m, [32m"FineBI"[0m, [32m"数据清洗"[0m]
+
+expected value at line 1 column 1
+
+
+ GET / 500 in 35ms (next.js: 13ms, application-code: 22ms)
+[browser] Uncaught Error: ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./src/data/experience.json:1:1)
+    at <unknown> (Error: (./src/data/experience.json:1:1)
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+⨯ ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"role"[0m: [32m"ERP 实施顾问（电商）"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   [32m"name"[0m: [32m"陈嘉斌"[0m,
+  [90m3 |[0m   [32m"title"[0m: [32m"数据分析师 | AI产品运营"[0m,
+  [90m4 |[0m   [32m"tagline"[0m: [32m"用数据驱动决策，以AI赋能产品"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"title"[0m: [32m"社区老年人健康数据监测与风险预警系统"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"category"[0m: [32m"数据处理"[0m,
+  [90m4 |[0m     [32m"items"[0m: [[32m"Python"[0m, [32m"SQL"[0m, [32m"Excel"[0m, [32m"Tableau"[0m, [32m"FineBI"[0m, [32m"数据清洗"[0m]
+
+expected value at line 1 column 1
+
+
+ GET / 500 in 36ms (next.js: 20ms, application-code: 16ms)
+[browser] Uncaught Error: ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./src/data/experience.json:1:1)
+    at <unknown> (Error: (./src/data/experience.json:1:1)
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+⨯ ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"role"[0m: [32m"ERP 实施顾问（电商）"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   [32m"name"[0m: [32m"陈嘉斌"[0m,
+  [90m3 |[0m   [32m"title"[0m: [32m"数据分析师 | AI产品运营"[0m,
+  [90m4 |[0m   [32m"tagline"[0m: [32m"用数据驱动决策，以AI赋能产品"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"title"[0m: [32m"社区老年人健康数据监测与风险预警系统"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"category"[0m: [32m"数据处理"[0m,
+  [90m4 |[0m     [32m"items"[0m: [[32m"Python"[0m, [32m"SQL"[0m, [32m"Excel"[0m, [32m"Tableau"[0m, [32m"FineBI"[0m, [32m"数据清洗"[0m]
+
+expected value at line 1 column 1
+
+
+ GET / 500 in 35ms (next.js: 17ms, application-code: 18ms)
+[browser] Uncaught Error: ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./src/data/experience.json:1:1)
+    at <unknown> (Error: (./src/data/experience.json:1:1)
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+⨯ ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"role"[0m: [32m"ERP 实施顾问（电商）"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿{
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   [32m"name"[0m: [32m"陈嘉斌"[0m,
+  [90m3 |[0m   [32m"title"[0m: [32m"数据分析师 | AI产品运营"[0m,
+  [90m4 |[0m   [32m"tagline"[0m: [32m"用数据驱动决策，以AI赋能产品"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"id"[0m: [35m1[0m,
+  [90m4 |[0m     [32m"title"[0m: [32m"社区老年人健康数据监测与风险预警系统"[0m,
+
+expected value at line 1 column 1
+
+
+
+./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+[31m[1m>[0m [90m1 |[0m ﻿[
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m   {
+  [90m3 |[0m     [32m"category"[0m: [32m"数据处理"[0m,
+  [90m4 |[0m     [32m"items"[0m: [[32m"Python"[0m, [32m"SQL"[0m, [32m"Excel"[0m, [32m"Tableau"[0m, [32m"FineBI"[0m, [32m"数据清洗"[0m]
+
+expected value at line 1 column 1
+
+
+ GET / 500 in 17ms (next.js: 7ms, application-code: 10ms)
+[browser] Uncaught Error: ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1
+
+
+    at <unknown> (Error: ./src/data/experience.json:1:1)
+    at <unknown> (Error: (./src/data/experience.json:1:1)
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] NotAllowedError: Failed to execute 'writeText' on 'Clipboard': Write permission denied.
+NotAllowedError: Failed to execute 'writeText' on 'Clipboard': Write permission denied. (file://D:/2Vibe_Coding/Personal_website/.next/dev/static/chunks/node_modules_next_dist_compiled_0o6l_m6._.js:3561:1285)
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 
+[browser] ./src/data/experience.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "role": "ERP 实施顾问（电商）",
+
+expected value at line 1 column 1 
+[browser] ./src/data/profile.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿{
+    | ^
+  2 |   "name": "陈嘉斌",
+  3 |   "title": "数据分析师 | AI产品运营",
+  4 |   "tagline": "用数据驱动决策，以AI赋能产品",
+
+expected value at line 1 column 1 
+[browser] ./src/data/projects.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "id": 1,
+  4 |     "title": "社区老年人健康数据监测与风险预警系统",
+
+expected value at line 1 column 1 
+[browser] ./src/data/skills.json:1:1
+Unable to make a module from invalid JSON
+> 1 | ﻿[
+    | ^
+  2 |   {
+  3 |     "category": "数据处理",
+  4 |     "items": ["Python", "SQL", "Excel", "Tableau", "FineBI", "数据清洗"]
+
+expected value at line 1 column 1 

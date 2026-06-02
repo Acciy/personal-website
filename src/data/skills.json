@@ -1,0 +1,45 @@
+[
+    {
+        "category": "数据处理",
+        "items": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Tableau",
+            "FineBI",
+            "数据清洗"
+        ]
+    },
+    {
+        "category": "AI 技术",
+        "items": [
+            "RAG",
+            "大模型优化",
+            "随机森林",
+            "ARIMA",
+            "NLP",
+            "模型训练"
+        ]
+    },
+    {
+        "category": "产品与运营",
+        "items": [
+            "RFM用户分层",
+            "SOP梳理",
+            "电商ERP",
+            "需求分析",
+            "数据可视化"
+        ]
+    },
+    {
+        "category": "系统开发",
+        "items": [
+            "Django",
+            "MySQL",
+            "Celery",
+            "Redis",
+            "B/S架构",
+            "Git"
+        ]
+    }
+]
