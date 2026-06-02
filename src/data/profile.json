@@ -21,10 +21,10 @@
   },
   "heroSkillTags": ["Python", "SQL", "Tableau", "Excel", "SPSS", "A/B Test", "用户分层", "Prompt Engineering", "RAG", "SOP撰写", "数据可视化", "竞品分析"],
   "socialLinks": [
-    { "name": "GitHub", "icon": "github", "url": "https://github.com" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/Acciy" },
     { "name": "Email", "icon": "email", "url": "mailto:bb2540739483@outlook.com" },
     { "name": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com" },
-    { "name": "微信", "icon": "wechat", "url": "#contact" }
+    { "name": "微信", "icon": "wechat", "url": "#" }
   ],
   "interests": {
         "Fitness": ["Running", "Gym", "Swimming"],

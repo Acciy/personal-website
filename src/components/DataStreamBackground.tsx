@@ -30,15 +30,15 @@ export default function DataStreamBackground() {
     if (prefersReducedMotion) return [];
 
     const isMobile = width < 768;
-    const colWidth = isMobile ? 28 : 22;
+    const colWidth = isMobile ? 32 : 24;
     const cols = Math.floor(width / colWidth);
     const drops: StreamDrop[] = [];
 
     for (let i = 0; i < cols; i++) {
-      // Not every column has a drop (sparse)
-      if (Math.random() > 0.55) continue;
+      // Higher density: 65% of columns have drops
+      if (Math.random() > 0.65) continue;
 
-      const length = Math.floor(Math.random() * 8) + 3;
+      const length = Math.floor(Math.random() * 10) + 5;
       const chars: string[] = [];
       for (let j = 0; j < length; j++) {
         chars.push(randomChar());
@@ -46,13 +46,13 @@ export default function DataStreamBackground() {
 
       drops.push({
         x: i * colWidth + Math.random() * 10,
-        y: Math.random() * height * -1, // start above viewport at random
-        speed: Math.random() * 0.6 + 0.2,
+        y: Math.random() * height * -1,
+        speed: Math.random() * 0.4 + 0.15,
         chars,
         length,
-        opacity: Math.random() * 0.04 + 0.02,
-        hue: Math.random() > 0.5 ? 190 : 270, // cyan or purple
-        fontSize: Math.random() * 4 + 10,
+        opacity: Math.random() * 0.12 + 0.06,
+        hue: Math.random() > 0.5 ? 190 : 275,
+        fontSize: Math.random() * 5 + 11,
         headIndex: 0,
       });
     }
@@ -87,9 +87,9 @@ export default function DataStreamBackground() {
         // Reset if off screen
         if (drop.y > canvas.height + drop.length * drop.fontSize) {
           drop.y = Math.random() * -100;
-          drop.speed = Math.random() * 0.6 + 0.2;
-          drop.opacity = Math.random() * 0.04 + 0.02;
-          drop.hue = Math.random() > 0.5 ? 190 : 270;
+          drop.speed = Math.random() * 0.4 + 0.15;
+          drop.opacity = Math.random() * 0.12 + 0.06;
+          drop.hue = Math.random() > 0.5 ? 190 : 275;
           drop.length = Math.floor(Math.random() * 8) + 3;
           drop.chars = [];
           for (let j = 0; j < drop.length; j++) {
@@ -112,23 +112,23 @@ export default function DataStreamBackground() {
 
           // Fade: head character brightest, trail fades
           const fadeRatio = 1 - i / drop.chars.length;
-          const charOpacity = drop.opacity * fadeRatio * 2.5;
+          const charOpacity = drop.opacity * fadeRatio * 3;
 
           // Head character brighter
           const isHead = i === 0;
-          const finalOpacity = isHead ? charOpacity * 1.5 : charOpacity;
+          const finalOpacity = Math.min(isHead ? charOpacity * 1.8 : charOpacity, 0.7);
 
           // Saturation: use the cyan/purple hue
-          const lightness = isHead ? 85 : 70;
-          const saturation = isHead ? 80 : 60;
+          const lightness = isHead ? 90 : 75;
+          const saturation = isHead ? 90 : 70;
 
           ctx.font = `${drop.fontSize}px "JetBrains Mono", "Fira Code", monospace`;
           ctx.fillStyle = `hsla(${drop.hue}, ${saturation}%, ${lightness}%, ${finalOpacity})`;
 
           // Subtle glow for head character
           if (isHead) {
-            ctx.shadowColor = `hsla(${drop.hue}, 80%, 70%, ${finalOpacity * 0.3})`;
-            ctx.shadowBlur = 4;
+            ctx.shadowColor = `hsla(${drop.hue}, 80%, 70%, ${finalOpacity * 0.4})`;
+            ctx.shadowBlur = 5;
           } else {
             ctx.shadowColor = 'transparent';
             ctx.shadowBlur = 0;
@@ -157,7 +157,7 @@ export default function DataStreamBackground() {
     <canvas
       ref={canvasRef}
       className="fixed inset-0 z-0 pointer-events-none"
-      style={{ opacity: 0.7 }}
+      style={{ opacity: 0.85 }}
       aria-hidden="true"
     />
   );
