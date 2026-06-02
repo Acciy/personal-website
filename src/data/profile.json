@@ -2,7 +2,7 @@
     "name": "陈嘉斌",
     "title": "数据分析师 | AI产品运营",
     "tagline": "用数据驱动决策，以AI赋能产品",
-    "bio": "西南大学（211）信息管理与信息系统专业本科毕业生，GPA 3.5/5.0。曾在作业帮、智谱华章、掌上先锋等公司实习，擅长Python数据分析、RAG大模型优化、电商ERP系统实施。具备从数据采集、清洗、分析到产品落地的全流程实操能力。",
+    "bio": "Hi，我是一名相信「数据是底色，运营是方法，AI 是杠杆」的复合型产品运营者。曾在作业帮等互联网公司参与 AI 产品运营与数据运营，覆盖 RAG 大模型、用户分层、ERP 部署等场景。如果你也在找一个人，他左手能写代码处理数据，右手能写 SOP 推动运营，脑子里还装着 AI 产品的可能性——那我们大概会聊得来。",
     "education": {
         "school": "西南大学（211）",
         "major": "信息管理与信息系统",
@@ -37,11 +37,12 @@
         "headline2": "数据价值",
         "schoolBadge": "211",
         "stats": [
-            { "value": "3+", "label": "Internship Experience" },
-            { "value": "5000+", "label": "Product SKUs Managed" },
-            { "value": "92%", "label": "Model Recall Rate" },
-            { "value": "40%", "label": "Satisfaction Boost" }
-        ]
+            { "label": "CDA 认证" },
+            { "label": "3+ 实习" },
+            { "label": "AI 能力" },
+            { "label": "211 本科" }
+        ],
+        "tagline": "在数据驱动决策的路上，持续迭代。"
     },
     "experience": {
         "label": "经历",
