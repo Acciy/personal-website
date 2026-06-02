@@ -202,6 +202,11 @@
   100% { background-position: 0 12px; }
 }
 
+@keyframes textShine {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
+
 /* ===== 动画类 ===== */
 
 .animate-float {

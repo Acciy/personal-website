@@ -7,6 +7,8 @@ import LiveClock from './LiveClock';
 import SocialIcons from './SocialIcons';
 import SkillTagCloud from './SkillTagCloud';
 import Avatar3D from './Avatar3D';
+import AmbientBlobs from './AmbientBlobs';
+import TextShine from './TextShine';
 
 const hero = profile.hero;
 
@@ -49,26 +51,12 @@ export default function HeroSection() {
         />
       </motion.div>
 
-      {/* ── Layer -1：霓虹光晕（慢 0.3x）── */}
+      {/* ── Layer -1：体积光雾（慢 0.3x）── */}
       <motion.div
         style={{ y: layerMinus1Y, opacity: layerMinus1Opacity }}
         className="absolute inset-0 z-0 pointer-events-none"
       >
-        <motion.div
-          animate={{ scale: [1, 1.4, 1], opacity: [0.15, 0.35, 0.15] }}
-          transition={{ repeat: Infinity, duration: 8, ease: 'easeInOut' }}
-          className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-accent/20 rounded-full blur-[120px]"
-        />
-        <motion.div
-          animate={{ scale: [1.2, 1, 1.2], opacity: [0.1, 0.25, 0.1] }}
-          transition={{ repeat: Infinity, duration: 10, ease: 'easeInOut' }}
-          className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-accent-purple/15 rounded-full blur-[100px]"
-        />
-        <motion.div
-          animate={{ scale: [1, 1.1, 1], opacity: [0.05, 0.15, 0.05] }}
-          transition={{ repeat: Infinity, duration: 12, ease: 'easeInOut', delay: 2 }}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/8 rounded-full blur-[150px]"
-        />
+        <AmbientBlobs />
       </motion.div>
 
       {/* ── Layer 0：主内容 - 头像 + 文字（基准 1x）── */}
@@ -111,7 +99,7 @@ export default function HeroSection() {
               transition={{ delay: 0.7, duration: 1, ease: [0.22, 1, 0.36, 1] }}
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold leading-[1.15] mb-6"
             >
-              <span className="block text-text-primary">{profile.name}</span>
+              <TextShine className="block text-text-primary">{profile.name}</TextShine>
             </motion.h1>
 
             {/* Typewriter */}
