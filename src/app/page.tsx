@@ -7,11 +7,13 @@ import SkillsSection from '@/components/SkillsSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 import ParticleBackground from '@/components/ParticleBackground';
+import MouseGlow from '@/components/MouseGlow';
 
 export default function Home() {
   return (
     <main className="relative">
       <ParticleBackground />
+      <MouseGlow />
       <Header />
       <HeroSection />
       <AboutSection />
