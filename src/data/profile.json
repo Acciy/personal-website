@@ -23,7 +23,6 @@
   "socialLinks": [
     { "name": "GitHub", "icon": "github", "url": "https://github.com/Acciy" },
     { "name": "Email", "icon": "email", "url": "mailto:bb2540739483@outlook.com" },
-    { "name": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com" },
     { "name": "微信", "icon": "wechat", "url": "#" }
   ],
   "interests": {
