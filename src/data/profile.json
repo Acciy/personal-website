@@ -14,12 +14,19 @@
     "hometown": "福建福州",
     "phone": "17265652436",
     "email": "bb2540739483@outlook.com",
-    "social": {
-        "email": "mailto:bb2540739483@outlook.com",
-        "linkedin": "",
-        "github": ""
-    },
-    "interests": {
+  "social": {
+    "email": "mailto:bb2540739483@outlook.com",
+    "linkedin": "",
+    "github": ""
+  },
+  "heroSkillTags": ["Python", "SQL", "Tableau", "Excel", "SPSS", "A/B Test", "用户分层", "Prompt Engineering", "RAG", "SOP撰写", "数据可视化", "竞品分析"],
+  "socialLinks": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com" },
+    { "name": "Email", "icon": "email", "url": "mailto:bb2540739483@outlook.com" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com" },
+    { "name": "微信", "icon": "wechat", "url": "#contact" }
+  ],
+  "interests": {
         "Fitness": ["Running", "Gym", "Swimming"],
         "Reading": ["Sci-Fi", "Psychology", "Technology"],
         "Music": ["Pop", "R&B", "Lo-fi"]

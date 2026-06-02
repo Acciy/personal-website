@@ -8,11 +8,13 @@ import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 import ParticleBackground from '@/components/ParticleBackground';
 import MouseGlow from '@/components/MouseGlow';
+import DataStreamBackground from '@/components/DataStreamBackground';
 
 export default function Home() {
   return (
     <main className="relative">
       <ParticleBackground />
+      <DataStreamBackground />
       <MouseGlow />
       <Header />
       <HeroSection />

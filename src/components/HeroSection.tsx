@@ -5,6 +5,8 @@ import Image from 'next/image';
 import profile from '@/data/profile.json';
 import Typewriter from './Typewriter';
 import LiveClock from './LiveClock';
+import SocialIcons from './SocialIcons';
+import SkillTagCloud from './SkillTagCloud';
 
 export default function HeroSection() {
   const ref = useRef<HTMLElement>(null);
@@ -170,6 +172,12 @@ export default function HeroSection() {
                 {hero?.ctaSecondary ?? '联系我'}
               </motion.a>
             </motion.div>
+
+            {/* 社交图标 */}
+            <SocialIcons links={profile.socialLinks ?? []} />
+
+            {/* 技能标签云 */}
+            <SkillTagCloud tags={profile.heroSkillTags ?? []} />
           </div>
         </div>
       </motion.div>
