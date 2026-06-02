@@ -9,6 +9,7 @@ import SkillTagCloud from './SkillTagCloud';
 import Avatar3D from './Avatar3D';
 import AmbientBlobs from './AmbientBlobs';
 import TextShine from './TextShine';
+import MagneticButton from './MagneticButton';
 
 const hero = profile.hero;
 
@@ -148,23 +149,12 @@ export default function HeroSection() {
               transition={{ delay: 1.4, duration: 0.6 }}
               className="flex items-center justify-center lg:justify-start gap-5 flex-wrap"
             >
-              <motion.a
-                href="#projects"
-                whileHover={{ scale: 1.05, boxShadow: '0 0 40px rgba(0, 212, 255, 0.35)' }}
-                whileTap={{ scale: 0.95 }}
-                className="group relative px-10 py-4 bg-accent text-background font-semibold rounded-full overflow-hidden transition-all duration-300 text-base"
-              >
-                <span className="relative z-10">{hero?.ctaPrimary ?? '查看项目'}</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-accent via-accent-purple to-accent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </motion.a>
-              <motion.a
-                href="#contact"
-                whileHover={{ scale: 1.05, borderColor: 'rgba(0, 212, 255, 0.5)' }}
-                whileTap={{ scale: 0.95 }}
-                className="px-10 py-4 border border-white/10 text-text-primary font-semibold rounded-full hover:border-accent/50 hover:text-accent transition-all duration-300 text-base"
-              >
+              <MagneticButton href="#projects" isPrimary>
+                {hero?.ctaPrimary ?? '查看项目'}
+              </MagneticButton>
+              <MagneticButton href="#contact">
                 {hero?.ctaSecondary ?? '联系我'}
-              </motion.a>
+              </MagneticButton>
             </motion.div>
             <SocialIcons links={profile.socialLinks ?? []} />
             <SkillTagCloud tags={profile.heroSkillTags ?? []} />
