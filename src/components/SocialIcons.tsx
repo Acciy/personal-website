@@ -2,6 +2,7 @@
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
+import { TIMELINE } from '@/lib/animationTimeline';
 
 interface SocialLink {
   name: string;
@@ -64,7 +65,7 @@ const containerVariants = {
   hidden: { opacity: 0 },
   show: {
     opacity: 1,
-    transition: { staggerChildren: 0.12, delayChildren: 1.4 },
+    transition: { staggerChildren: 0.12, delayChildren: TIMELINE.socialIconsEntrance },
   },
 };
 

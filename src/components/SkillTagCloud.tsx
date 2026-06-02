@@ -1,5 +1,6 @@
 'use client';
 import { motion } from 'framer-motion';
+import { TIMELINE } from '@/lib/animationTimeline';
 
 interface SkillTagCloudProps {
   tags: string[];
@@ -11,7 +12,7 @@ const containerVariants = {
     opacity: 1,
     transition: {
       staggerChildren: 0.06,
-      delayChildren: 1.7,
+      delayChildren: TIMELINE.skillTagsStart,
     },
   },
 };
