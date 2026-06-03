@@ -5,7 +5,7 @@ import type { NextConfig } from "next";
 // For static export, configure these at CDN/web server level (Vercel, Cloudflare, Nginx).
 const cspHeader = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-eval'",                 // 'unsafe-eval' needed by framer-motion animations
+  "script-src 'self' 'unsafe-eval' 'unsafe-inline'",     // Next.js requires unsafe-inline for runtime scripts
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com", // inline styles from framer-motion
   "font-src 'self' https://fonts.gstatic.com",        // Google Fonts (until self-hosted)
   "img-src 'self' data: blob:",                       // images + canvas blobs

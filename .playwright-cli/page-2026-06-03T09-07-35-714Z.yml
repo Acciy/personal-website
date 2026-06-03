@@ -1,0 +1,386 @@
+- main [ref=e2]:
+  - navigation [ref=e4]:
+    - button "陈嘉斌" [ref=e5] [cursor=pointer]
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - button "首页" [ref=e8] [cursor=pointer]: 首页
+      - listitem [ref=e10]:
+        - button "关于" [ref=e11] [cursor=pointer]
+      - listitem [ref=e12]:
+        - button "经历" [ref=e13] [cursor=pointer]
+      - listitem [ref=e14]:
+        - button "项目" [ref=e15] [cursor=pointer]
+      - listitem [ref=e16]:
+        - button "技能" [ref=e17] [cursor=pointer]
+      - listitem [ref=e18]:
+        - button "联系" [ref=e19] [cursor=pointer]
+  - generic [ref=e20]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - img "陈嘉斌" [ref=e32]
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e36]: "1"
+            - generic [ref=e37]: "7"
+            - generic [ref=e38]: ":"
+            - generic [ref=e39]: "0"
+            - generic [ref=e40]: "7"
+            - generic [ref=e41]: ":"
+            - generic [ref=e42]: "3"
+            - generic [ref=e43]: "4"
+          - generic [ref=e44]: 2026/06/03周三
+      - generic [ref=e45]:
+        - generic [ref=e48]: 欢迎访问我的个人主页
+        - heading "陈嘉斌" [level=1] [ref=e49]:
+          - generic [ref=e50]: 陈嘉斌
+        - paragraph [ref=e55]: 用数据驱动决策，以AI赋能产品
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - link "查看项目" [ref=e60] [cursor=pointer]:
+          - /url: "#projects"
+          - text: 查看项目
+        - link "联系我" [ref=e62] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=e63]:
+        - link "通过GitHub联系" [ref=e64] [cursor=pointer]:
+          - /url: https://github.com/Acciy
+          - img [ref=e67]
+        - link "通过Email联系" [ref=e69] [cursor=pointer]:
+          - /url: mailto:bb2540739483@outlook.com
+          - img [ref=e72]
+        - button "通过微信联系" [ref=e75] [cursor=pointer]:
+          - img [ref=e78]
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e82]: "#"
+          - text: Python
+        - generic [ref=e83]:
+          - generic [ref=e84]: "#"
+          - text: SQL
+        - generic [ref=e85]:
+          - generic [ref=e86]: "#"
+          - text: Tableau
+        - generic [ref=e87]:
+          - generic [ref=e88]: "#"
+          - text: Excel
+        - generic [ref=e89]:
+          - generic [ref=e90]: "#"
+          - text: SPSS
+        - generic [ref=e91]:
+          - generic [ref=e92]: "#"
+          - text: A/B Test
+        - generic [ref=e93]:
+          - generic [ref=e94]: "#"
+          - text: 用户分层
+        - generic [ref=e95]:
+          - generic [ref=e96]: "#"
+          - text: Prompt Engineering
+        - generic [ref=e97]:
+          - generic [ref=e98]: "#"
+          - text: RAG
+        - generic [ref=e99]:
+          - generic [ref=e100]: "#"
+          - text: SOP撰写
+        - generic [ref=e101]:
+          - generic [ref=e102]: "#"
+          - text: 数据可视化
+        - generic [ref=e103]:
+          - generic [ref=e104]: "#"
+          - text: 竞品分析
+    - generic [ref=e107]: 向下滚动
+  - generic [ref=e114]:
+    - paragraph [ref=e115]: 关于我
+    - heading "将想法转化为 数据价值" [level=2] [ref=e116]:
+      - text: 将想法转化为
+      - text: 数据价值
+    - paragraph [ref=e118]: Hi，我是一名相信「数据是底色，运营是方法，AI 是杠杆」的复合型产品运营者。曾在作业帮等互联网公司参与 AI 产品运营与数据运营，覆盖 RAG 大模型、用户分层、ERP 部署等场景。如果你也在找一个人，他左手能写代码处理数据，右手能写 SOP 推动运营，脑子里还装着 AI 产品的可能性——那我们大概会聊得来。
+    - generic [ref=e119]:
+      - generic [ref=e121]: CDA 认证
+      - generic [ref=e123]: 3+ 实习
+      - generic [ref=e125]: AI 能力
+      - generic [ref=e127]: 211 本科
+    - paragraph [ref=e128]: 在数据驱动决策的路上，持续迭代。
+    - generic [ref=e129]:
+      - paragraph [ref=e130]: Interests
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]: Fitness
+          - generic [ref=e134]: Running
+          - generic [ref=e135]: Gym
+          - generic [ref=e136]: Swimming
+        - generic [ref=e137]:
+          - generic [ref=e138]: Reading
+          - generic [ref=e139]: Sci-Fi
+          - generic [ref=e140]: Psychology
+          - generic [ref=e141]: Technology
+        - generic [ref=e142]:
+          - generic [ref=e143]: Music
+          - generic [ref=e144]: Pop
+          - generic [ref=e145]: R&B
+          - generic [ref=e146]: Lo-fi
+  - generic [ref=e150]:
+    - generic [ref=e151]:
+      - paragraph [ref=e152]: 经历
+      - heading "教育 & 实习" [level=2] [ref=e153]
+      - paragraph [ref=e154]: 学术背景与职业经历的双重积累
+    - generic [ref=e156]:
+      - generic [ref=e157]:
+        - generic [ref=e158]:
+          - img [ref=e160]
+          - generic [ref=e163]:
+            - heading "教育背景" [level=3] [ref=e164]
+            - paragraph [ref=e165]: ACADEMIC BACKGROUND
+        - generic [ref=e175]:
+          - generic [ref=e177]:
+            - generic [ref=e178]:
+              - heading "西南大学（211）" [level=3] [ref=e179]
+              - paragraph [ref=e180]: 本科 · 信息管理与信息系统
+            - generic [ref=e181]: 2022.09 - 2026.06
+          - generic [ref=e182]:
+            - text: GPA
+            - generic [ref=e184]: 3.5/5.0（专业前35%）
+          - generic [ref=e186]:
+            - paragraph [ref=e187]: 核心课程
+            - generic [ref=e188]:
+              - generic [ref=e189]: Python编程与数据分析
+              - generic [ref=e190]: 人工智能
+              - generic [ref=e191]: 数据库原理(SQL)
+              - generic [ref=e192]: 数据科学
+              - generic [ref=e193]: 统计学
+              - generic [ref=e194]: 数据结构
+              - generic [ref=e195]: 计算机组成原理
+              - generic [ref=e196]: 运筹学
+          - generic [ref=e197]:
+            - paragraph [ref=e198]: 校园经历
+            - generic [ref=e199]:
+              - generic [ref=e200]: 校内乒乓球社团成员
+              - generic [ref=e201]: 西南大学青年大学习优秀标兵
+      - generic [ref=e202]:
+        - generic [ref=e203]:
+          - img [ref=e205]
+          - generic [ref=e207]:
+            - heading "实习经历" [level=3] [ref=e208]
+            - paragraph [ref=e209]: INTERNSHIP EXPERIENCE
+        - generic [ref=e211]:
+          - generic [ref=e218]:
+            - generic [ref=e220]:
+              - generic [ref=e221]:
+                - heading "ERP 实施顾问（电商）" [level=3] [ref=e222]
+                - paragraph [ref=e223]: 北京掌上先机网络科技有限公司
+              - generic [ref=e224]: 2025.08 - 2025.10
+            - paragraph [ref=e225]: 参与电商ERP系统部署，搭建进-销-存全业务流程体系。完成5000+商品SKU信息初始化配置，落地安全库存、库存预警、多仓同步核心功能，跟进订单履约全流程。
+            - generic [ref=e226]:
+              - generic [ref=e227]: ERP系统
+              - generic [ref=e228]: 电商流程
+              - generic [ref=e229]: 库存管理
+          - generic [ref=e236]:
+            - generic [ref=e238]:
+              - generic [ref=e239]:
+                - heading "AI 产品运营" [level=3] [ref=e240]
+                - paragraph [ref=e241]: 作业帮教育科技（北京）有限公司
+              - generic [ref=e242]: 2025.04 - 2025.07
+            - paragraph [ref=e243]: 搭建高考志愿填报模块，用Python完成3年录取数据清洗与标准化。构建FAQ向量索引并接入RAG模型，Top1命中率从60%提升至80%。完成院校-专业-职业信息模块搭建。
+            - generic [ref=e244]:
+              - generic [ref=e245]: RAG模型
+              - generic [ref=e246]: 数据清洗
+              - generic [ref=e247]: 产品运营
+          - generic [ref=e254]:
+            - generic [ref=e256]:
+              - generic [ref=e257]:
+                - heading "数据运营" [level=3] [ref=e258]
+                - paragraph [ref=e259]: 北京智谱华章科技有限公司
+              - generic [ref=e260]: 2024.07 - 2024.10
+            - paragraph [ref=e261]: 负责AI视频通话、AI作业辅导项目数据准备，优化流程使标注效率提升30%，准确率保持99%以上。推动AI视频通话用户满意度提升40%，AI辅导产品错误率降低25%。
+            - generic [ref=e262]:
+              - generic [ref=e263]: 数据标注
+              - generic [ref=e264]: 流程优化
+              - generic [ref=e265]: 跨部门协作
+  - generic [ref=e268]:
+    - generic [ref=e269]:
+      - paragraph [ref=e270]: 项目
+      - heading "精选项目" [level=2] [ref=e271]
+      - paragraph [ref=e272]: 每一个项目都是一次创新的尝试
+    - generic [ref=e274]:
+      - generic [ref=e277]:
+        - img "社区老年人健康数据监测与风险预警系统" [ref=e279]
+        - generic [ref=e280]:
+          - heading "社区老年人健康数据监测与风险预警系统" [level=3] [ref=e281]
+          - paragraph [ref=e282]: 本科毕业设计。采用Django+MySQL三层架构，创新设计规则引擎AI双轨预警机制，集成Celery+Redis异步任务调度，通过随机森林算法实现跌倒风险分级评估（正类召回率92.1%），ARIMA模型实现血压短时序预测。
+          - generic [ref=e283]:
+            - generic [ref=e284]: Python
+            - generic [ref=e285]: Django
+            - generic [ref=e286]: MySQL
+            - generic [ref=e287]: Celery
+            - generic [ref=e288]: Redis
+            - generic [ref=e289]: 随机森林
+            - generic [ref=e290]: ARIMA
+      - generic [ref=e293]:
+        - img "用户消费行为分析项目" [ref=e295]
+        - generic [ref=e296]:
+          - heading "用户消费行为分析项目" [level=3] [ref=e297]
+          - paragraph [ref=e298]: 西南大学大数据竞赛项目。处理用户行为数据，完成数据清洗与特征工程，构建RFM用户分层模型，模型准确率85%，输出数据分析报告与运营优化策略。
+          - generic [ref=e299]:
+            - generic [ref=e300]: Python
+            - generic [ref=e301]: 数据分析
+            - generic [ref=e302]: RFM模型
+            - generic [ref=e303]: 特征工程
+      - generic [ref=e306]:
+        - img [ref=e308]:
+          - generic [ref=e312]: 账户总览
+          - generic [ref=e314]: 总资产
+          - generic [ref=e315]: ¥12,850
+          - generic [ref=e318]: 餐饮 ¥3,200
+          - generic [ref=e321]: 购物 ¥2,100
+          - generic [ref=e324]: 交通 ¥1,450
+          - generic [ref=e329]: E-R 数据模型
+          - generic [ref=e331]: 用户表
+          - generic [ref=e332]: user_id PK
+          - generic [ref=e333]: name, phone
+          - generic [ref=e335]: 账户表
+          - generic [ref=e336]: account_id PK
+          - generic [ref=e337]: balance, type
+          - generic [ref=e339]: 交易表
+          - generic [ref=e340]: trans_id PK
+          - generic [ref=e341]: amount, date
+          - generic [ref=e344]: 技术栈
+          - generic [ref=e346]: MySQL
+          - generic [ref=e348]: E-R建模
+          - generic [ref=e350]: 系统分析
+          - generic [ref=e352]: 数据库设计 · 系统分析报告 · 存储优化
+          - generic [ref=e353]: "03"
+        - generic [ref=e354]:
+          - heading "个人理财APP信息系统设计与开发" [level=3] [ref=e355]
+          - paragraph [ref=e356]: 主导APP系统数据库全流程设计，绘制E-R图，完成数据模型与核心表结构搭建。撰写系统分析报告，优化数据存储与流转效率，保障系统运行稳定性。
+          - generic [ref=e357]:
+            - generic [ref=e358]: 数据库设计
+            - generic [ref=e359]: E-R图
+            - generic [ref=e360]: 系统分析
+            - generic [ref=e361]: MySQL
+  - generic [ref=e365]:
+    - generic [ref=e366]:
+      - paragraph [ref=e367]: 技能
+      - heading "专业技能" [level=2] [ref=e368]
+      - paragraph [ref=e369]: 多维度技能矩阵，全方位支撑项目落地
+    - generic [ref=e371]:
+      - generic [ref=e376]:
+        - heading "数据处理" [level=3] [ref=e377]
+        - generic [ref=e378]:
+          - generic [ref=e380]:
+            - generic [ref=e381]: Python
+            - generic [ref=e382]: 90%
+          - generic [ref=e385]:
+            - generic [ref=e386]: SQL
+            - generic [ref=e387]: 85%
+          - generic [ref=e390]:
+            - generic [ref=e391]: Excel
+            - generic [ref=e392]: 80%
+          - generic [ref=e395]:
+            - generic [ref=e396]: Tableau
+            - generic [ref=e397]: 75%
+          - generic [ref=e400]:
+            - generic [ref=e401]: FineBI
+            - generic [ref=e402]: 70%
+          - generic [ref=e405]:
+            - generic [ref=e406]: 数据清洗
+            - generic [ref=e407]: 88%
+      - generic [ref=e413]:
+        - heading "AI 技术" [level=3] [ref=e414]
+        - generic [ref=e415]:
+          - generic [ref=e417]:
+            - generic [ref=e418]: RAG
+            - generic [ref=e419]: 85%
+          - generic [ref=e422]:
+            - generic [ref=e423]: 大模型优化
+            - generic [ref=e424]: 80%
+          - generic [ref=e427]:
+            - generic [ref=e428]: 随机森林
+            - generic [ref=e429]: 75%
+          - generic [ref=e432]:
+            - generic [ref=e433]: ARIMA
+            - generic [ref=e434]: 70%
+          - generic [ref=e437]:
+            - generic [ref=e438]: NLP
+            - generic [ref=e439]: 72%
+          - generic [ref=e442]:
+            - generic [ref=e443]: 模型训练
+            - generic [ref=e444]: 78%
+      - generic [ref=e450]:
+        - heading "产品与运营" [level=3] [ref=e451]
+        - generic [ref=e452]:
+          - generic [ref=e454]:
+            - generic [ref=e455]: RFM用户分层
+            - generic [ref=e456]: 82%
+          - generic [ref=e459]:
+            - generic [ref=e460]: SOP梳理
+            - generic [ref=e461]: 85%
+          - generic [ref=e464]:
+            - generic [ref=e465]: 电商ERP
+            - generic [ref=e466]: 80%
+          - generic [ref=e469]:
+            - generic [ref=e470]: 需求分析
+            - generic [ref=e471]: 88%
+          - generic [ref=e474]:
+            - generic [ref=e475]: 数据可视化
+            - generic [ref=e476]: 80%
+      - generic [ref=e482]:
+        - heading "系统开发" [level=3] [ref=e483]
+        - generic [ref=e484]:
+          - generic [ref=e486]:
+            - generic [ref=e487]: Django
+            - generic [ref=e488]: 82%
+          - generic [ref=e491]:
+            - generic [ref=e492]: MySQL
+            - generic [ref=e493]: 85%
+          - generic [ref=e496]:
+            - generic [ref=e497]: Celery
+            - generic [ref=e498]: 75%
+          - generic [ref=e501]:
+            - generic [ref=e502]: Redis
+            - generic [ref=e503]: 70%
+          - generic [ref=e506]:
+            - generic [ref=e507]: B/S架构
+            - generic [ref=e508]: 78%
+          - generic [ref=e511]:
+            - generic [ref=e512]: Git
+            - generic [ref=e513]: 80%
+  - generic [ref=e518]:
+    - generic [ref=e519]:
+      - paragraph [ref=e520]: 联系
+      - heading "期待与您 合作" [level=2] [ref=e521]:
+        - text: 期待与您
+        - text: 合作
+      - paragraph [ref=e522]: 如果您有合适的工作机会或合作意向，欢迎随时联系我！
+    - generic [ref=e523]:
+      - link "邮箱 bb2540739483@outlook.com" [ref=e526] [cursor=pointer]:
+        - /url: mailto:bb2540739483@outlook.com
+        - img [ref=e528]
+        - paragraph [ref=e530]: 邮箱
+        - paragraph [ref=e531]: bb2540739483@outlook.com
+      - link "电话 17265652436" [ref=e534] [cursor=pointer]:
+        - /url: tel:17265652436
+        - img [ref=e536]
+        - paragraph [ref=e538]: 电话
+        - paragraph [ref=e539]: "17265652436"
+      - link "籍贯 福建福州" [ref=e542] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e544]
+        - paragraph [ref=e547]: 籍贯
+        - paragraph [ref=e548]: 福建福州
+    - link "发送邮件" [ref=e550] [cursor=pointer]:
+      - /url: mailto:bb2540739483@outlook.com
+      - generic [ref=e551]: 发送邮件
+      - img [ref=e552]
+  - generic [ref=e558]:
+    - generic [ref=e559]:
+      - heading "陈嘉斌" [level=3] [ref=e560]
+      - paragraph [ref=e561]: 数据分析师 | AI产品运营
+    - navigation [ref=e562]:
+      - button "首页" [ref=e563] [cursor=pointer]
+      - button "关于" [ref=e564] [cursor=pointer]
+      - button "经历" [ref=e565] [cursor=pointer]
+      - button "项目" [ref=e566] [cursor=pointer]
+      - button "技能" [ref=e567] [cursor=pointer]
+      - button "联系" [ref=e568] [cursor=pointer]
+    - generic [ref=e569]:
+      - paragraph [ref=e570]: © 2026 陈嘉斌. 保留所有权利。
+      - paragraph [ref=e571]: 用心设计与构建
