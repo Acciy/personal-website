@@ -1,8 +1,10 @@
 'use client';
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 import projects from '@/data/projects.json';
 import profile from '@/data/profile.json';
 import Card3D from './Card3D';
+import ProjectConceptVisual from './ProjectConceptVisual';
 
 const prj = profile.projects;
 
@@ -13,9 +15,12 @@ interface Project {
   tags: string[];
   image: string;
   link: string;
+  visual?: string;
 }
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
+  const isConcept = project.visual === 'concept';
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 50, rotateX: 8 }}
@@ -25,24 +30,41 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     >
       <Card3D className="h-full">
         <div className="group glass-card rounded-2xl overflow-hidden hover:border-accent/25 transition-all duration-500 flex flex-col h-full">
-          <div className="relative aspect-[3/2] bg-gradient-to-br from-surface to-background overflow-hidden">
-            <div className="absolute inset-0">
-              <div className="absolute top-0 right-0 w-32 h-32 bg-accent/10 rounded-full blur-[60px] group-hover:bg-accent/20 transition-all duration-700" />
-              <div className="absolute bottom-0 left-0 w-24 h-24 bg-accent-purple/5 rounded-full blur-[40px] group-hover:bg-accent-purple/15 transition-all duration-700" />
-            </div>
-            <div className="absolute inset-0 flex items-center justify-center">
-              <motion.span className="text-7xl md:text-8xl font-serif font-bold text-white/[0.03] group-hover:text-accent/10 transition-colors duration-700 select-none">
-                {String(index + 1).padStart(2, '0')}
-              </motion.span>
-            </div>
-            <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-surface to-transparent" />
+
+          {/* ── Card header image area ── */}
+          <div className="relative aspect-[16/10] bg-gradient-to-br from-surface to-background overflow-hidden">
+            {isConcept ? (
+              <ProjectConceptVisual />
+            ) : (
+              <Image
+                src={project.image}
+                alt={project.title}
+                fill
+                className="object-cover group-hover:scale-105 transition-transform duration-700"
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              />
+            )}
+            {/* Gradient overlay at bottom */}
+            <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-surface/80 to-transparent pointer-events-none" />
           </div>
+
+          {/* ── Card body ── */}
           <div className="p-6 md:p-7 flex-1 flex flex-col">
-            <h3 className="text-lg md:text-xl font-bold mb-3 group-hover:text-accent transition-colors duration-300 leading-snug">{project.title}</h3>
-            <p className="text-text-secondary text-sm leading-relaxed mb-5 flex-1 line-clamp-3">{project.description}</p>
+            <h3 className="text-lg md:text-xl font-bold mb-3 group-hover:text-accent transition-colors duration-300 leading-snug">
+              {project.title}
+            </h3>
+            <p className="text-text-secondary text-sm leading-relaxed mb-5 flex-1 line-clamp-3">
+              {project.description}
+            </p>
             <div className="flex flex-wrap gap-2">
               {project.tags.map((t) => (
-                <motion.span key={t} whileHover={{ scale: 1.05, y: -2 }} className="px-2.5 py-1 text-xs bg-white/[0.03] rounded-md text-text-muted border border-white/[0.06] hover:border-accent/20 hover:text-accent/80 transition-all duration-300">{t}</motion.span>
+                <motion.span
+                  key={t}
+                  whileHover={{ scale: 1.05, y: -2 }}
+                  className="px-2.5 py-1 text-xs bg-white/[0.03] rounded-md text-text-muted border border-white/[0.06] hover:border-accent/20 hover:text-accent/80 transition-all duration-300"
+                >
+                  {t}
+                </motion.span>
               ))}
             </div>
           </div>
