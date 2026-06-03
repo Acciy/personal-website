@@ -1,6 +1,6 @@
-import type { NextConfig } from "next";
+﻿import type { NextConfig } from "next";
 
-// ── Security: Content-Security-Policy ──
+// 鈹€鈹€ Security: Content-Security-Policy 鈹€鈹€
 // NOTE: CSP headers via next.config only work with `next start` (server mode).
 // For static export, configure these at CDN/web server level (Vercel, Cloudflare, Nginx).
 const cspHeader = [
@@ -17,12 +17,15 @@ const cspHeader = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
-  // ── Static export: images must be unoptimized ──
+  // 鈹€鈹€ Static export: images must be unoptimized 鈹€鈹€
   images: {
     unoptimized: true,
   },
-
-  // ── Security headers (effective with `next start`; for static export use CDN) ──
+  
+  // 鈹€鈹€ Static export output 鈹€鈹€
+  output: "export",
+  
+  // 鈹€鈹€ Security headers (effective with `next start`; for static export use CDN) 鈹€鈹€
   async headers() {
     return [
       {
